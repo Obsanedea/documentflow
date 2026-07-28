@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DocumentFlow - Professional PDF Tools</title>
+    <link rel="stylesheet" href="/styles/main.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container header-content">
+            <div class="logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                    <polyline points="14 2 14 8 20 8"></polyline>
+                    <line x1="16" y1="13" x2="8" y2="13"></line>
+                    <line x1="16" y1="17" x2="8" y2="17"></line>
+                    <polyline points="10 9 9 9 8 9"></polyline>
+                </svg>
+                <span>DocumentFlow</span>
+            </div>
+            <nav class="nav">
+                <button class="nav-btn" data-action="home">Tools</button>
+                <button class="nav-btn" data-action="projects">Projects</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <!-- Home View - Tool Selection -->
+        <section id="view-home" class="view active">
+            <div class="container">
+                <div class="hero">
+                    <h1>Professional PDF Tools</h1>
+                    <p>Merge, split, compress, and organize your PDF documents with ease.</p>
+                </div>
+                
+                <div class="tools-grid">
+                    <div class="tool-card" data-tool="merge">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/>
+                            </svg>
+                        </div>
+                        <h3>Merge PDF</h3>
+                        <p>Combine multiple PDFs into one document</p>
+                    </div>
+                    
+                    <div class="tool-card" data-tool="organize">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <line x1="12" y1="8" x2="12" y2="16"/>
+                                <line x1="8" y1="12" x2="16" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3>Page Organizer</h3>
+                        <p>Rearrange, rotate, duplicate, or delete pages</p>
+                    </div>
+                    
+                    <div class="tool-card" data-tool="align">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                                <line x1="12" y1="22.08" x2="12" y2="12"/>
+                            </svg>
+                        </div>
+                        <h3>Smart Alignment</h3>
+                        <p>Normalize page layout across documents</p>
+                    </div>
+                    
+                    <div class="tool-card" data-tool="compress">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="17 8 12 3 7 8"/>
+                                <line x1="12" y1="3" x2="12" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3>Compress PDF</h3>
+                        <p>Reduce file size while maintaining quality</p>
+                    </div>
+                    
+                    <div class="tool-card" data-tool="split">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+                                <line x1="12" y1="3" x2="12" y2="21"/>
+                            </svg>
+                        </div>
+                        <h3>Split PDF</h3>
+                        <p>Extract pages or page ranges</p>
+                    </div>
+                    
+                    <div class="tool-card" data-tool="remove">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="15" y1="9" x2="9" y2="15"/>
+                                <line x1="9" y1="9" x2="15" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3>Remove Pages</h3>
+                        <p>Delete unwanted pages from PDF</p>
+                    </div>
+                    
+                    <div class="tool-card" data-tool="rotate">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polyline points="23 4 23 10 17 10"/>
+                                <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"/>
+                            </svg>
+                        </div>
+                        <h3>Rotate Pages</h3>
+                        <p>Rotate individual or multiple pages</p>
+                    </div>
+                    
+                    <div class="tool-card" data-tool="reorder">
+                        <div class="tool-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="8" y1="6" x2="21" y2="6"/>
+                                <line x1="8" y1="12" x2="21" y2="12"/>
+                                <line x1="8" y1="18" x2="21" y2="18"/>
+                                <line x1="3" y1="6" x2="3.01" y2="6"/>
+                                <line x1="3" y1="12" x2="3.01" y2="12"/>
+                                <line x1="3" y1="18" x2="3.01" y2="18"/>
+                            </svg>
+                        </div>
+                        <h3>Reorder Pages</h3>
+                        <p>Drag and drop to rearrange pages</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Tool Workspace View -->
+        <section id="view-workspace" class="view">
+            <div class="container workspace-container">
+                <div class="workspace-header">
+                    <button class="btn-back" onclick="app.navigate('home')">← Back to Tools</button>
+                    <h2 id="workspace-title">Tool Name</h2>
+                    <div class="workspace-actions">
+                        <button class="btn btn-secondary" id="save-project-btn" onclick="app.saveProject()">Save Project</button>
+                        <button class="btn btn-primary" id="process-btn" onclick="app.processPDF()">Process PDF</button>
+                    </div>
+                </div>
+                
+                <!-- Upload Area -->
+                <div class="upload-area" id="upload-area">
+                    <div class="upload-content">
+                        <svg class="upload-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                            <polyline points="17 8 12 3 7 8"/>
+                            <line x1="12" y1="3" x2="12" y2="15"/>
+                        </svg>
+                        <h3>Drop PDF files here</h3>
+                        <p>or click to browse</p>
+                        <input type="file" id="file-input" accept=".pdf" multiple hidden>
+                    </div>
+                </div>
+                
+                <!-- Files/Pages Grid -->
+                <div class="files-grid" id="files-grid"></div>
+                
+                <!-- Tool-specific Controls -->
+                <div class="tool-controls" id="tool-controls"></div>
+                
+                <!-- Progress Indicator -->
+                <div class="progress-overlay" id="progress-overlay">
+                    <div class="progress-content">
+                        <div class="spinner"></div>
+                        <p id="progress-text">Processing...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects View -->
+        <section id="view-projects" class="view">
+            <div class="container">
+                <div class="projects-header">
+                    <button class="btn-back" onclick="app.navigate('home')">← Back to Tools</button>
+                    <h2>Your Projects</h2>
+                    <button class="btn btn-primary" onclick="app.createNewProject()">+ New Project</button>
+                </div>
+                
+                <div class="projects-list" id="projects-list"></div>
+            </div>
+        </section>
+
+        <!-- Result View -->
+        <section id="view-result" class="view">
+            <div class="container result-container">
+                <div class="result-card">
+                    <div class="result-icon">✓</div>
+                    <h2>Success!</h2>
+                    <p id="result-message">Your PDF has been processed.</p>
+                    <div class="result-info" id="result-info"></div>
+                    <div class="result-actions">
+                        <a class="btn btn-primary" id="download-btn" download>Download PDF</a>
+                        <button class="btn btn-secondary" onclick="app.navigate('home')">Create Another</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>DocumentFlow - Professional PDF Document Preparation</p>
+            <p class="footer-note">Files are automatically deleted after 24 hours for your privacy.</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notifications -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <script src="/js/app.js" type="module"></script>
+</body>
+</html>
