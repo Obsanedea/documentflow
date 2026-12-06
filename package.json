@@ -8,9 +8,15 @@
     "start": "node backend/server.js",
     "dev": "node --watch backend/server.js",
     "build": "echo 'Frontend is vanilla JS - no build step required'",
-    "test": "echo 'Tests coming soon'"
+    "test": "node --test"
   },
-  "keywords": ["pdf", "merge", "split", "compress", "organize"],
+  "keywords": [
+    "pdf",
+    "merge",
+    "split",
+    "compress",
+    "organize"
+  ],
   "author": "",
   "license": "MIT",
   "dependencies": {
